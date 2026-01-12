@@ -1,0 +1,11 @@
+{
+  "Index": {
+    "title": "Welcome to Menu",
+    "callWaiter": "Call Waiter",
+    "bill": "Request Bill"
+  },
+  "Waiter": {
+    "success": "Waiter is coming!",
+    "error": "An error occurred."
+  }
+}
